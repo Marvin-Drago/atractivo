@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Formulario Atractivo</title>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Solicitud de Servicios</h2>
+        <form action="" id="registroForm">
+            <div class="form-group">
+                <label for="">Nombre Completo</label>
+                <input type="text" id="Nombre" required>
+                <small>Campo Obligatorio</small>
+            </div>
+
+            <div class="form-group">
+                <label for="">Correo Electrónico</label>
+                <input type="email" id="email" required>
+                <small>Correo Invalido</small>
+            </div>
+
+            <div class="form-group">
+                <label for="">Teléfono</label>
+                <input type="number" id="telefono" required>
+                <small>Campo Obligatorio</small>
+            </div>
+
+            <div class="form-group">
+                <label for="">Mensaje o Asunto</label>
+                <input type="text" id="mensaje" required>
+            </div>
+
+            <div class="form-group checkbox">
+                <input type="checkbox" id="terminos" required>
+                <label for="terminos">Acepto los Término y Condiciones</label>
+            </div>
+            <button type="submit" class="btn-enviar"><strong>Enviar</strong></button><br><br>
+            <button type="reset" class="btn-nuevo"><strong>Nuevo</strong></button>
+        </form>
+    </div>
+</body>
+</html>
